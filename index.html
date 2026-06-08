@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuotePilot — Instant ballpark cost for your home project. Free.</title>
+<meta name="description" content="Get a transparent, itemized ballpark cost for painting, remodels, decks, roofing and more — in 30 seconds, before you call a contractor. Free, no signup.">
+<link rel="canonical" href="https://dukotah.github.io/quotepilot/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QuotePilot">
+<meta property="og:title" content="What will your home project actually cost?">
+<meta property="og:description" content="A transparent, itemized ballpark estimate in 30 seconds — before you call a contractor. Free, no signup.">
+<meta property="og:url" content="https://dukotah.github.io/quotepilot/">
+<meta property="og:image" content="https://dukotah.github.io/quotepilot/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QuotePilot — instant home-project cost estimate">
+<meta name="twitter:description" content="Transparent itemized ballpark in 30 seconds. Free, no signup.">
+<meta name="twitter:image" content="https://dukotah.github.io/quotepilot/og-image.png">
+<meta name="theme-color" content="#faf8f4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"QuotePilot","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free transparent ballpark cost estimator for home-improvement projects.","publisher":{"@type":"Organization","name":"Copper Bay Labs","url":"https://copperbaytech.com"}}
+</script>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead"><div class="wrap bar">
+  <a class="brand" href="./" aria-label="QuotePilot home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M34 6H14a4 4 0 0 0-4 4v20a4 4 0 0 0 1.2 2.8l22 22a4 4 0 0 0 5.6 0l16-16a4 4 0 0 0 0-5.6l-22-22A4 4 0 0 0 34 6Z" fill="none" stroke="var(--bay)" stroke-width="5"/><circle cx="24" cy="20" r="4.5" fill="var(--copper)"/></svg>
+    <span class="wordmark">QuotePilot</span></a>
+  <nav class="nav" aria-label="Primary"><a href="about.html">About</a><a href="#estimator">Estimate</a></nav>
+</div></header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Free home-project estimator</p>
+      <h1>What will it <em>actually cost?</em></h1>
+      <p class="lede">Get a transparent, itemized <strong>ballpark range</strong> for your project in 30 seconds — before you sit through a single sales pitch. No signup, no email wall.</p>
+      <p><a class="btn primary lg" href="#estimator">Estimate my project →</a></p>
+    </div>
+  </section>
+
+  <section id="estimator" class="estimator">
+    <div class="wrap">
+      <div class="panel">
+        <div class="controls">
+          <div class="cg">
+            <label for="project">Project</label>
+            <select id="project"></select>
+          </div>
+          <div class="cg" id="size-group">
+            <label for="size"><span id="size-label">Size</span> · <strong id="size-val"></strong></label>
+            <input type="range" id="size" />
+          </div>
+          <div class="cg">
+            <span class="lbl-text">Finish level</span>
+            <div class="tiers" id="tiers" role="radiogroup" aria-label="Finish level"></div>
+          </div>
+        </div>
+        <div class="estimate" id="estimate" aria-live="polite"></div>
+      </div>
+      <p class="disclaimer">Ballpark national ranges for planning only — not a quote or bid. Actual cost depends on your region, materials, site conditions, and contractor. <a href="about.html">How we estimate →</a></p>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2 class="section-title">Why a ballpark first?</h2>
+      <div class="grid3">
+        <div class="feature"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Walk in informed</h3><p>Know the realistic range before a salesperson anchors you. Spot a quote that's way high — or suspiciously low.</p></div>
+        <div class="feature"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h12"/></svg><h3>See the breakdown</h3><p>We split labor and materials and show the math, so you understand what drives the number — no black box.</p></div>
+        <div class="feature"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg><h3>Plan your budget</h3><p>Decide if it's worth getting bids before spending an afternoon on contractor calls. Copy or share your estimate.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap narrow">
+      <h2 class="section-title">Questions</h2>
+      <details open><summary>Is this a real quote?</summary><p>No. It's a planning <em>ballpark</em> built from typical national cost ranges. A real quote requires a contractor to see your space. Use this to set expectations and sanity-check the bids you get.</p></details>
+      <details><summary>Where do the numbers come from?</summary><p>Widely-published per-unit cost ranges for each project type, multiplied by your size and finish level, then split into labor and materials. The full method is on the <a href="about.html">About</a> page.</p></details>
+      <details><summary>Why is the range so wide?</summary><p>Because real costs genuinely vary that much — by region, materials, access, and how finished the existing space is. A narrow number would be dishonest. The range is the point.</p></details>
+      <details><summary>Do you store my answers?</summary><p>No. Everything runs in your browser. There's no signup, no email wall, and no tracking pixel.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap foot">
+  <div><a class="brand small" href="./" aria-label="QuotePilot home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M34 6H14a4 4 0 0 0-4 4v20a4 4 0 0 0 1.2 2.8l22 22a4 4 0 0 0 5.6 0l16-16a4 4 0 0 0 0-5.6l-22-22A4 4 0 0 0 34 6Z" fill="none" stroke="var(--copper)" stroke-width="5"/><circle cx="24" cy="20" r="4.5" fill="currentColor"/></svg><span class="wordmark">QuotePilot</span></a><p class="fine">Ballpark estimates for planning — not a quote.</p></div>
+  <nav class="foot-nav" aria-label="Footer"><a href="about.html">About</a><a href="about.html#privacy">Privacy</a><a href="https://copperbaytech.com" target="_blank" rel="noopener">Copper Bay Labs ↗</a></nav>
+</div><div class="wrap"><p class="madeby">A <a href="https://copperbaytech.com" target="_blank" rel="noopener">Copper Bay Labs</a> product.</p></div></footer>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

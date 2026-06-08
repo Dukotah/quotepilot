@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About QuotePilot — how we estimate</title>
+<meta name="description" content="How QuotePilot builds a transparent home-project cost estimate from published per-unit ranges, size, and finish level — and why the range is honest. By Copper Bay Labs.">
+<link rel="canonical" href="https://dukotah.github.io/quotepilot/about.html">
+<meta property="og:image" content="https://dukotah.github.io/quotepilot/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dukotah.github.io/quotepilot/og-image.png">
+<meta name="theme-color" content="#faf8f4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+  <a class="brand" href="./" aria-label="QuotePilot home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M34 6H14a4 4 0 0 0-4 4v20a4 4 0 0 0 1.2 2.8l22 22a4 4 0 0 0 5.6 0l16-16a4 4 0 0 0 0-5.6l-22-22A4 4 0 0 0 34 6Z" fill="none" stroke="var(--bay)" stroke-width="5"/><circle cx="24" cy="20" r="4.5" fill="var(--copper)"/></svg>
+    <span class="wordmark">QuotePilot</span></a>
+  <nav class="nav" aria-label="Primary"><a href="about.html" aria-current="page">About</a><a href="./#estimator">Estimate</a></nav>
+</div></header>
+
+<main id="main"><article class="doc wrap narrow">
+  <h1>How QuotePilot estimates</h1>
+  <p class="lede">No black box. Here's exactly how the number is built — and why we show a range instead of a single figure.</p>
+
+  <div class="callout"><strong>It's a ballpark, not a quote.</strong> QuotePilot is a planning tool. A real quote requires a contractor to assess your specific space, materials, and site conditions. Use this to set expectations and sanity-check the bids you receive.</div>
+
+  <h2>The method</h2>
+  <p>For each project type we use a <strong>published per-unit cost range</strong> (dollars per square foot, linear foot, window, or system — combining typical labor and materials). Your estimate is:</p>
+  <p><code>per-unit range × your size × finish multiplier</code></p>
+  <p>We then split the total into <strong>labor</strong> and <strong>materials</strong> using a typical ratio for that trade, so you can see what drives the cost.</p>
+
+  <h2>Finish levels</h2>
+  <table>
+    <tr><th>Level</th><th>Multiplier</th><th>Means</th></tr>
+    <tr><td>Basic</td><td>0.85×</td><td>builder-grade materials, straightforward scope</td></tr>
+    <tr><td>Standard</td><td>1.0×</td><td>mid-range materials and finishes</td></tr>
+    <tr><td>Premium</td><td>1.4×</td><td>high-end materials, custom work</td></tr>
+  </table>
+
+  <h2>Why the range is wide</h2>
+  <p>Because real costs genuinely vary that much. Region, material choices, site access, permits, and how finished the existing space is can swing a project by 2–3×. A narrow, confident number would be misleading. The honest answer is a range — and that's what helps you spot a bid that's wildly off.</p>
+
+  <h2 id="privacy">Your privacy</h2>
+  <p>Everything runs in your browser. There's no signup, no email wall, and nothing is stored or sent to a server. Your project details stay on your device.</p>
+
+  <h2>Who's behind it</h2>
+  <p>QuotePilot is a product of <strong>Copper Bay Labs</strong>, the product studio of <a href="https://copperbaytech.com" target="_blank" rel="noopener">Copper Bay Tech</a>.</p>
+
+  <p><a href="./">← Estimate a project</a></p>
+</article></main>
+
+<footer class="footer"><div class="wrap foot">
+  <div><a class="brand small" href="./" aria-label="QuotePilot home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M34 6H14a4 4 0 0 0-4 4v20a4 4 0 0 0 1.2 2.8l22 22a4 4 0 0 0 5.6 0l16-16a4 4 0 0 0 0-5.6l-22-22A4 4 0 0 0 34 6Z" fill="none" stroke="var(--copper)" stroke-width="5"/><circle cx="24" cy="20" r="4.5" fill="currentColor"/></svg><span class="wordmark">QuotePilot</span></a><p class="fine">Ballpark estimates for planning — not a quote.</p></div>
+  <nav class="foot-nav" aria-label="Footer"><a href="about.html">About</a><a href="about.html#privacy">Privacy</a><a href="https://copperbaytech.com" target="_blank" rel="noopener">Copper Bay Labs ↗</a></nav>
+</div><div class="wrap"><p class="madeby">A <a href="https://copperbaytech.com" target="_blank" rel="noopener">Copper Bay Labs</a> product.</p></div></footer>
+</body>
+</html>

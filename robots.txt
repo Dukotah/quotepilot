@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /og-template.html
+Disallow: /touch-template.html
+
+Sitemap: https://dukotah.github.io/quotepilot/sitemap.xml
